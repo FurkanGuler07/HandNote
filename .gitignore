@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# IDE Settings
+.vscode/
+.idea/
+
+# User Data / Saved Loops
+loop_data.json
+
+# Model files (Optional, but best to ignore heavy files if possible, though we need it)
+# We will keep hand_landmarker.task as it is required to run.
+# If it is huge (>100MB), we should use LFS, but it is small (~8MB).
