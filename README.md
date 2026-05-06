@@ -4,9 +4,6 @@
 
 HandNote converts your hand movements into music in real-time using Computer Vision. It features a drum machine, a synthesizer piano, and a full loop station for creating beats on the fly.
 
-![HandNote Demo](https://via.placeholder.com/800x450.png?text=HandNote+Demo)
-_(Replace with actual screenshot)_
-
 ## Features 🚀
 
 ### 1. Multi-Mode Instrument
